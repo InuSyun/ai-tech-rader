@@ -1,0 +1,17 @@
+# ローカルの環境変数と秘密情報
+.env
+.env.*
+!.env.example
+
+# フロントエンドの依存パッケージとビルド結果
+node_modules/
+dist/
+
+# Pythonの仮想環境とキャッシュ
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 本人用の設定、取得した記事の作業データ、更新ログ
+/local-data/
