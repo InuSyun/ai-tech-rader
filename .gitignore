@@ -15,3 +15,5 @@ __pycache__/
 
 # 本人用の設定、取得した記事の作業データ、更新ログ
 /local-data/
+
+AGENTS.md
